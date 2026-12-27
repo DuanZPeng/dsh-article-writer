@@ -1,0 +1,58 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { width: 1200px; height: 675px; font-family: "Microsoft YaHei", "PingFang SC", sans-serif; }
+  .wrap {
+    position: relative; width: 1200px; height: 675px; overflow: hidden;
+    background: linear-gradient(180deg, #0b1220 0%, #182038 100%);
+    padding: 58px 72px; display: flex; flex-direction: column;
+  }
+  .grid {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(to right, rgba(255,255,255,.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255,255,255,.05) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+  .tag {
+    position: relative; align-self: flex-start;
+    background: #fc5531; color: #fff; font-size: 20px; letter-spacing: 1px;
+    padding: 10px 18px; border-radius: 8px; font-weight: 600;
+  }
+  .t1 { position: relative; margin-top: 42px; font-size: 62px; font-weight: 700; color: #f1f5f9; line-height: 1.15; }
+  .t2 { position: relative; font-size: 62px; font-weight: 700; color: #fc5531; line-height: 1.15; margin-top: 6px; }
+  .sub { position: relative; margin-top: 26px; font-size: 34px; color: #cbd5e1; font-weight: 600; }
+  .chips { position: relative; margin-top: 34px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .chip {
+    display: flex; align-items: center; gap: 14px; height: 68px; padding: 0 16px;
+    background: rgba(17,28,48,.92); border: 1px solid #2d3e5c; border-radius: 12px;
+  }
+  .bar { width: 6px; height: 68px; border-radius: 3px; margin-left: -16px; }
+  .num { font-size: 22px; font-weight: 700; }
+  .txt { font-size: 24px; color: #f1f5f9; }
+  .foot { position: absolute; left: 72px; bottom: 46px; font-size: 20px; color: #94a3b8; }
+  .foot2 { position: absolute; right: 72px; bottom: 46px; font-size: 20px; color: #64748b; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="grid"></div>
+    <div class="tag">PROMPT ENGINEERING</div>
+    <div class="t1">用 AI 改老项目</div>
+    <div class="t2">总被「顺手重构」？</div>
+    <div class="sub">6 条提示词，把返工率压下来</div>
+    <div class="chips">
+      <div class="chip"><div class="bar" style="background:#fc5531"></div><div class="num" style="color:#fc5531">01</div><div class="txt">先读代码，别急着改</div></div>
+      <div class="chip"><div class="bar" style="background:#38bdf8"></div><div class="num" style="color:#38bdf8">02</div><div class="txt">划死最小修改范围</div></div>
+      <div class="chip"><div class="bar" style="background:#fc5531"></div><div class="num" style="color:#fc5531">03</div><div class="txt">让 AI 自己审一遍</div></div>
+      <div class="chip"><div class="bar" style="background:#38bdf8"></div><div class="num" style="color:#38bdf8">04</div><div class="txt">不许凭空造轮子</div></div>
+      <div class="chip"><div class="bar" style="background:#fc5531"></div><div class="num" style="color:#fc5531">05</div><div class="txt">规范写进常驻规则</div></div>
+      <div class="chip"><div class="bar" style="background:#38bdf8"></div><div class="num" style="color:#38bdf8">06</div><div class="txt">任务后交变更总结</div></div>
+    </div>
+    <div class="foot">墨衍 MoGrow · CSDN</div>
+    <div class="foot2">AI Coding · 6 Prompts</div>
+  </div>
+</body>
+</html>

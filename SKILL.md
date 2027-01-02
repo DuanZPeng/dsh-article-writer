@@ -178,6 +178,7 @@ description: 把一篇参考内容（网页/文档/别人文章）重写成一�
 **怎么写：**
 
 - 每条列清楚：作者 / 机构、标题、来源站点或仓库名、发布日期（有就写）、可点的原文 URL；多条用编号列表。
+- **URL 必须写成 Markdown 链接**：`[文本或网址](https://…)`（例 `[https://github.com/zhinea/tinydroid](https://github.com/zhinea/tinydroid)`）。只贴裸 URL 不会自动变成超链接——`api-publish.mjs` 只把 `[文本](URL)` 转成 `<a>`，裸 URL 会原样留在纯文本里。发布后用文章页 HTML 检查确实出现 `<a href="…">`。
 - 文中的具体数据、引述、结论要在句子里交代来源（例如"项目 README 说……"），不能只把链接堆在文末装样子。
 - 直接引用原文用引号；转述要换成自己的话并保留出处（红线见第二节：≥25 字连续重合必须改）。
 - 项目自报的数据注明"项目方自测，未经第三方复测"；不确定的删掉，不编来源。
@@ -190,7 +191,7 @@ description: 把一篇参考内容（网页/文档/别人文章）重写成一�
 ```markdown
 ## 参考资料
 
-- zhinea. tinydroid：An entire Android emulator in 50 MB of RAM（含 README、docs/architecture.md）[EB/OL]. GitHub, 2026-12-28. https://github.com/zhinea/tinydroid
+- zhinea. tinydroid：An entire Android emulator in 50 MB of RAM（含 README、docs/architecture.md）[EB/OL]. GitHub, 2026-12-28. [https://github.com/zhinea/tinydroid](https://github.com/zhinea/tinydroid)
 ```
 
 ## 六、成稿检查清单（发出去之前）
@@ -206,6 +207,7 @@ description: 把一篇参考内容（网页/文档/别人文章）重写成一�
 - [ ] 若用户要求口语化：通读一遍，删掉"综上所述 / 值得注意的是 / 由此可见"这类书面腔；短句、人称呼、设问都有
 - [ ] 发布前合规自检 9 项已逐条过（见「五点六」），CSDN 平台专项（洗稿 / 开源协议 / 涉密）也确认了
 - [ ] 参考了他人资料的文章，正文末尾有「## 参考资料」：作者 / 机构、标题、日期、URL 齐全；**不凑数、不把同一来源拆成多条、不列 API 调用**；无外部来源时不伪造
+- [ ] 参考资料的 URL 写成了 Markdown 链接 `[文本](URL)`（不是裸 URL）；发布后线上 HTML 里能查到 `<a href>` 可点
 
 ## 七、交给发布
 

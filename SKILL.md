@@ -182,15 +182,15 @@ description: 把一篇参考内容（网页/文档/别人文章）重写成一�
 - 直接引用原文用引号；转述要换成自己的话并保留出处（红线见第二节：≥25 字连续重合必须改）。
 - 项目自报的数据注明"项目方自测，未经第三方复测"；不确定的删掉，不编来源。
 - 纯原创、没有外部参考的文章：不要伪造参考资料；可以写一句"本文为原创实践，未引用外部资料"。
-- 多个来源全部列出，不能只挑一个"权威来源"。
+- **不要凑数**：引用了几份来源就列几条。只有一个 GitHub 项目，就只列这一条；不要把同一个仓库的 README、docs、代码页面拆成多条，也不要把 API / 抓取地址、搜索结果页、AI 工具本身当参考资料列出来。
+- 引用了多个不同来源就全部列出；只有一个来源就只列一条，不能为了看着"有出处"硬凑。
 
 **版式（放在正文末尾、结论之后）：**
 
 ```markdown
 ## 参考资料
 
-1. zhinea. Tinydroid（README）[EB/OL]. GitHub, 2026-12-28. https://github.com/zhinea/tinydroid
-2. zhinea. How Tinydroid works（docs/architecture.md）[EB/OL]. GitHub. https://github.com/zhinea/tinydroid/blob/main/docs/architecture.md
+- zhinea. tinydroid：An entire Android emulator in 50 MB of RAM（含 README、docs/architecture.md）[EB/OL]. GitHub, 2026-12-28. https://github.com/zhinea/tinydroid
 ```
 
 ## 六、成稿检查清单（发出去之前）
@@ -205,7 +205,7 @@ description: 把一篇参考内容（网页/文档/别人文章）重写成一�
 - [ ] 封面文字 ≤5 字、全中文
 - [ ] 若用户要求口语化：通读一遍，删掉"综上所述 / 值得注意的是 / 由此可见"这类书面腔；短句、人称呼、设问都有
 - [ ] 发布前合规自检 9 项已逐条过（见「五点六」），CSDN 平台专项（洗稿 / 开源协议 / 涉密）也确认了
-- [ ] 参考了他人资料的文章，正文末尾有「## 参考资料」：作者 / 机构、标题、日期、URL 齐全；无外部来源时不伪造
+- [ ] 参考了他人资料的文章，正文末尾有「## 参考资料」：作者 / 机构、标题、日期、URL 齐全；**不凑数、不把同一来源拆成多条、不列 API 调用**；无外部来源时不伪造
 
 ## 七、交给发布
 
